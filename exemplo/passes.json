@@ -1,0 +1,45 @@
+{
+  "snow_extra": 0,
+  "passes": [
+    {
+      "name": "Colo Alto",
+      "altitude_m": 2757,
+      "gradient_pct": 9.5,
+      "length_km": 24,
+      "status": "open",
+      "snow_risk": 35
+    },
+    {
+      "name": "Passo Verde",
+      "altitude_m": 2104,
+      "gradient_pct": 7.2,
+      "length_km": 18,
+      "status": "open",
+      "snow_risk": 20
+    },
+    {
+      "name": "Serra Branca",
+      "altitude_m": 3120,
+      "gradient_pct": 11.8,
+      "length_km": 31,
+      "status": "seasonal",
+      "snow_risk": 72
+    },
+    {
+      "name": "Vale Fundo",
+      "altitude_m": 1640,
+      "gradient_pct": 5.4,
+      "length_km": 14,
+      "status": "open",
+      "snow_risk": 8
+    },
+    {
+      "name": "Crista Norte",
+      "altitude_m": 2890,
+      "gradient_pct": 10.6,
+      "length_km": 27,
+      "status": "closed",
+      "snow_risk": 64
+    }
+  ]
+}
